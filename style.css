@@ -1,0 +1,53 @@
+ #project{
+        background-color: rgb(11, 15, 13);
+        padding: 30px;
+    }
+
+    .title{
+        color: white;
+    }
+    #aboutpar{
+        font-size: 20px;
+        color: black
+    }
+   #navbar {
+  position: fixed;
+  top: 0;
+  height: 80px;
+  width: 100%;
+  z-index: 1000;
+}
+#skills,#contact,#About,#project,#name {
+  margin: 20px;
+  scroll-margin-top: 80px;
+  border-radius: 8px;
+}
+.skills span ,.skills2 span{
+  display: inline-block;
+  background: #3498db;
+  color: #fff;
+  padding: 8px 14px;
+  margin: 6px;
+  border-radius: 6px;
+}
+.skills,.skills2{
+  margin-top: 20px;
+  width: 50%;
+}
+h3{
+  margin-top: 20px;
+}
+.heading{
+    color: white;
+}
+.icon{
+  width: 40px;
+  height: 40px;
+  margin-right: 20px;
+}
+#profile_pic{
+width: 50%;
+}
+.head{
+  margin-top: 80px;
+}
